@@ -1,0 +1,44 @@
+{
+    "name": "WasteScan",
+    "type": "object",
+    "properties": {
+        "photo_url": {
+            "type": "string",
+            "description": "Photo of the waste"
+        },
+        "ai_classification": {
+            "type": "object",
+            "properties": {
+                "waste_type": {
+                    "type": "string"
+                },
+                "material": {
+                    "type": "string"
+                },
+                "recyclable": {
+                    "type": "boolean"
+                },
+                "environmental_impact": {
+                    "type": "string"
+                },
+                "disposal_guidance": {
+                    "type": "string"
+                },
+                "estimated_decomposition_time": {
+                    "type": "string"
+                }
+            }
+        },
+        "location": {
+            "type": "string"
+        },
+        "scan_date": {
+            "type": "string",
+            "format": "date"
+        }
+    },
+    "required": [
+        "photo_url",
+        "ai_classification"
+    ]
+}

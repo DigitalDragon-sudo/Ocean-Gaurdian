@@ -1,0 +1,34 @@
+{
+    "name": "Achievement",
+    "type": "object",
+    "properties": {
+        "badge_type": {
+            "type": "string",
+            "enum": [
+                "first_cleanup",
+                "beach_guardian",
+                "eco_warrior",
+                "ocean_hero",
+                "plastic_crusher",
+                "metal_collector",
+                "glass_master",
+                "team_leader",
+                "consistency_champion",
+                "impact_maker"
+            ],
+            "description": "Type of achievement badge"
+        },
+        "earned_date": {
+            "type": "string",
+            "format": "date"
+        },
+        "mission_id": {
+            "type": "string",
+            "description": "Related cleanup mission ID"
+        }
+    },
+    "required": [
+        "badge_type",
+        "earned_date"
+    ]
+}

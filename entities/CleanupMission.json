@@ -1,0 +1,71 @@
+{
+    "name": "CleanupMission",
+    "type": "object",
+    "properties": {
+        "location": {
+            "type": "string",
+            "description": "Beach or ocean location"
+        },
+        "date": {
+            "type": "string",
+            "format": "date"
+        },
+        "duration_minutes": {
+            "type": "number",
+            "description": "Duration of cleanup in minutes"
+        },
+        "waste_collected_kg": {
+            "type": "number",
+            "description": "Total weight of waste collected in kg"
+        },
+        "plastic_items": {
+            "type": "number",
+            "default": 0
+        },
+        "metal_items": {
+            "type": "number",
+            "default": 0
+        },
+        "glass_items": {
+            "type": "number",
+            "default": 0
+        },
+        "other_items": {
+            "type": "number",
+            "default": 0
+        },
+        "photo_urls": {
+            "type": "array",
+            "items": {
+                "type": "string"
+            },
+            "description": "Photos from the cleanup"
+        },
+        "ai_analysis": {
+            "type": "string",
+            "description": "AI-generated waste analysis"
+        },
+        "points_earned": {
+            "type": "number",
+            "default": 0
+        },
+        "participants": {
+            "type": "number",
+            "default": 1
+        },
+        "notes": {
+            "type": "string"
+        },
+        "latitude": {
+            "type": "number"
+        },
+        "longitude": {
+            "type": "number"
+        }
+    },
+    "required": [
+        "location",
+        "date",
+        "waste_collected_kg"
+    ]
+}
